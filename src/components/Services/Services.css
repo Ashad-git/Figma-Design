@@ -1,0 +1,134 @@
+.services {
+  position: relative;
+  margin-top: var(--section-gap);
+  padding-bottom: 100px;
+}
+
+.services-heading {
+  margin-bottom: 60px;
+}
+
+.services-list {
+  border-bottom: 1.5px solid rgba(17, 17, 17, 0.15);
+}
+
+.service-row {
+  display: grid;
+  grid-template-columns: 240px 1fr auto;
+  align-items: center;
+  padding: 40px 0;
+  border-top: 1.5px solid rgba(17, 17, 17, 0.15);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.service-meta-desc {
+  font-family: "Satoshi-Regular", sans-serif;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 180px;
+}
+
+.service-title {
+  font-family: "Satoshi-Bold", sans-serif;
+  font-size: clamp(22px, 3.5vw, 36px);
+  color: var(--black);
+  transition: transform 0.3s ease;
+}
+
+.service-arrow-btn {
+  width: 50px;
+  height: 50px;
+  border: 1.5px solid var(--black);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  background-color: transparent;
+}
+
+.arrow-icon {
+  font-size: 20px;
+  color: var(--black);
+  transition: transform 0.3s ease, color 0.3s ease;
+  line-height: 1;
+}
+
+/* Service Row Hover Animations */
+.service-row:hover .service-arrow-btn {
+  background-color: var(--black);
+}
+
+.service-row:hover .arrow-icon {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+.service-row:hover .service-title {
+  transform: translateX(10px);
+}
+
+/* Decorations (z-index: 1) */
+.services-smiley {
+  position: absolute;
+  right: 180px;
+  bottom: -40px;
+  width: 90px;
+  height: 90px;
+  transform: rotate(15deg);
+  z-index: 1;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  .service-row {
+    grid-template-columns: 200px 1fr auto;
+    padding: 32px 0;
+  }
+  
+  .services-smiley {
+    right: 80px;
+    bottom: -30px;
+    width: 75px;
+    height: 75px;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-heading {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .service-row {
+    grid-template-columns: 1fr auto;
+    gap: 16px;
+    padding: 24px 0;
+  }
+
+  .service-meta-desc {
+    display: none; /* Hide descriptions on mobile to keep layout clean */
+  }
+
+  .service-title {
+    font-size: 20px;
+  }
+
+  .service-arrow-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .arrow-icon {
+    font-size: 16px;
+  }
+
+  .services-smiley {
+    right: 32px;
+    bottom: -20px;
+    width: 65px;
+    height: 65px;
+  }
+}

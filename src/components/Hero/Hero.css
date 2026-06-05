@@ -1,0 +1,149 @@
+.hero {
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 80px;
+  position: relative;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: clamp(38px, 6vw, 76px);
+  line-height: 1.15;
+  margin-bottom: 28px;
+}
+
+.hero-description {
+  font-family: "Satoshi-Regular", sans-serif;
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 600px;
+  margin-bottom: 60px;
+}
+
+/* Row of staggered avatars */
+.hero-avatars-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Staggered Vertical Offsets for the 8 avatars */
+.hero-avatar-item.index-0 {
+  transform: translateY(20px);
+}
+.hero-avatar-item.index-1 {
+  transform: translateY(-10px);
+}
+.hero-avatar-item.index-2 {
+  transform: translateY(15px);
+}
+.hero-avatar-item.index-3 {
+  transform: translateY(-30px);
+}
+.hero-avatar-item.index-4 {
+  transform: translateY(25px);
+}
+.hero-avatar-item.index-5 {
+  transform: translateY(-20px);
+}
+.hero-avatar-item.index-6 {
+  transform: translateY(10px);
+}
+.hero-avatar-item.index-7 {
+  transform: translateY(-15px);
+}
+
+/* Decorative SVGs */
+.hero-blob {
+  position: absolute;
+  top: 80px;
+  right: -50px;
+  width: 90px;
+  height: auto;
+  opacity: 0.85;
+}
+
+.hero-curve {
+  position: absolute;
+  top: 320px;
+  left: -120px;
+  width: 200px;
+  height: auto;
+  transform: rotate(-10deg);
+  opacity: 0.9;
+}
+
+.underline-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-svg {
+  position: absolute;
+  left: 0;
+  bottom: -32px; 
+  width: 120%;
+  z-index: -1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .hero-avatars-row {
+    gap: 8px;
+  }
+
+  .hero-curve {
+    left: -40px;
+    top: 230px;
+    width: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .hero-title {
+    font-size: 38px;
+    line-height: 1.25;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+
+  .hero-avatars-row {
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .hero-avatar-item {
+    transform: none !important; /* Flatten avatars on mobile */
+  }
+
+  .hero-blob {
+    right: 10px;
+    top: 20px;
+    width: 60px;
+  }
+
+  .hero-curve {
+    left: -30px;
+    top: 150px;
+    width: 80px;
+  }
+}

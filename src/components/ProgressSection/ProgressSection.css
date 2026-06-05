@@ -1,0 +1,142 @@
+.progress-section {
+  position: relative;
+}
+
+.progress-content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 80px;
+    padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.progress-image-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.progress-image-frame {
+  position: relative;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.08);
+}
+
+.progress-img {
+  width: 100%;
+  height: 100%;
+}
+
+.progress-text {
+  position: relative;
+  padding-left: 20px;
+}
+
+.progress-title {
+  margin-bottom: 24px;
+}
+
+.progress-description {
+  font-family: "Satoshi-Regular", sans-serif;
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.85;
+  margin-bottom: 32px;
+  max-width: 480px;
+}
+
+/* Decorations (z-index: 1) */
+.connecting-curve {
+  position: absolute;
+  top: -190px;
+  right: -60px;
+  width: 420px;
+  height: auto;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+.progress-triangle-top-left {
+  position: absolute;
+  top: 80px;
+  left: -10px;
+  width: 200px;
+  height: 140px;
+  z-index: 1;
+}
+
+.progress-triangle-bottom-right {
+  position: absolute;
+  bottom: 60px;
+  left: 250px;
+  width: 200px;
+  height: 140px;
+  z-index: 3;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 992px) {
+  .progress-content {
+    gap: 40px;
+  }
+  
+  .progress-image-frame {
+    width: 300px;
+    height: 300px;
+  }
+
+  .progress-triangle-bottom-right {
+    left: 270px;
+  }
+
+  .connecting-curve {
+    top: -140px;
+    right: -40px;
+    width: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  .progress-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .progress-image-wrapper {
+    justify-content: center;
+    order: 2; /* Move image down on mobile for natural reading flow */
+  }
+
+  .progress-text {
+    padding-left: 0;
+    order: 1;
+  }
+
+  .progress-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .read-more-link {
+    justify-content: center;
+  }
+
+  .progress-triangle-top-left {
+    left: 12%;
+    top: -10px;
+  }
+
+  .progress-triangle-bottom-right {
+    left: auto;
+    right: 12%;
+    bottom: 0px;
+  }
+
+  .connecting-curve {
+    display: none; /* Hide large curves on mobile to avoid horizontal scrolling */
+  }
+}

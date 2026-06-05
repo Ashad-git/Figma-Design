@@ -1,0 +1,77 @@
+.avatar-container {
+  display: inline-block;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  background-color: var(--green-light);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.avatar-container:hover {
+  transform: scale(1.05) translateY(-2px);
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Avatar Sizes */
+.avatar-size-48 {
+  width: 48px;
+  height: 48px;
+}
+
+.avatar-size-52 {
+  width: 52px;
+  height: 52px;
+}
+
+.avatar-size-56 {
+  width: 56px;
+  height: 56px;
+}
+
+.avatar-size-60 {
+  width: 60px;
+  height: 60px;
+}
+
+.avatar-size-70 {
+  width: 70px;
+  height: 70px;
+}
+
+.avatar-size-80 {
+  width: 80px;
+  height: 80px;
+}
+
+.avatar-size-85 {
+  width: 85px;
+  height: 85px;
+}
+
+.avatar-size-90 {
+  width: 90px;
+  height: 90px;
+}
+
+.avatar-size-95 {
+  width: 95px;
+  height: 95px;
+}
+
+.avatar-size-100 {
+  width: 100px;
+  height: 100px;
+}
+
+.avatar-size-110 {
+  width: 110px;
+  height: 110px;
+}
